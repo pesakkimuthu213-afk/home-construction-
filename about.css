@@ -1,0 +1,294 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #17243a;
+}
+
+/* Navbar */
+
+.navbar {
+    background: #06152d;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff781c;
+    font-size: 30px;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 4px;
+    margin-left: 35px;
+    color: #ccc;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav .active {
+    color: #ff781c;
+}
+
+/* Hero */
+
+.about-hero {
+    height: 320px;
+    background:
+    linear-gradient(rgba(3,15,35,.75), rgba(3,15,35,.75)),
+    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e")
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #ff8b36;
+    font-size: 18px;
+}
+
+/* About Section */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 8%;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h4,
+.choose-section h4 {
+    color: #ff781c;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-text h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.about-text p {
+    color: #667085;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff781c;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #d95c0c;
+}
+
+/* Statistics */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: #071a35;
+    padding: 45px 6%;
+    text-align: center;
+}
+
+.stat-box h2 {
+    color: #ff781c;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.stat-box p {
+    color: white;
+    font-size: 15px;
+}
+
+/* Mission and Vision */
+
+.mission-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 80px 8%;
+}
+
+.mission-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.mission-card h2 {
+    margin-bottom: 15px;
+    color: #ff781c;
+}
+
+.mission-card p {
+    color: #667085;
+    line-height: 1.7;
+}
+
+/* Why Choose Us */
+
+.choose-section {
+    background: #eaf0f7;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.choose-section h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.choose-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.choose-box {
+    background: white;
+    text-align: left;
+    padding: 25px;
+    border-left: 4px solid #ff781c;
+    border-radius: 5px;
+}
+
+.choose-box h3 {
+    margin-bottom: 12px;
+}
+
+.choose-box p {
+    color: #667085;
+    line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+    background: #06152d;
+    text-align: center;
+    color: white;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: #ff781c;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #c5cbd5;
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .about-section {
+        flex-direction: column;
+        padding: 45px 6%;
+    }
+
+    .statistics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .mission-section {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+    }
+
+    .choose-container {
+        grid-template-columns: 1fr;
+    }
+}
